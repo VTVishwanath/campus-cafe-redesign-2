@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenBean Campus Café</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>GreenBean Campus Café</h1>
+    <button id="theme-toggle">Dark Mode</button>
+  </header>
+
+  <section class="filter-section">
+    <button data-filter="all">All</button>
+    <button data-filter="coffee">Coffee</button>
+    <button data-filter="snacks">Snacks</button>
+  </section>
+
+  <main>
+    <section id="menu-grid">
+      <article class="card" data-category="coffee">
+        <h2>Latte</h2>
+        <p>$3.50</p>
+      </article>
+      <article class="card" data-category="coffee">
+        <h2>Cappuccino</h2>
+        <p>$4.00</p>
+      </article>
+      <article class="card" data-category="snacks">
+        <h2>Blueberry Muffin</h2>
+        <p>$2.75</p>
+      </article>
+      <article class="card" data-category="snacks">
+        <h2>Granola Bar</h2>
+        <p>$3.25</p>
+      </article>
+    </section>
+
+    <section id="feedback-section">
+      <form id="feedback-form">
+        <label>
+          Name (anonymized)
+          <input type="text" placeholder="e.g. Student123" required>
+        </label>
+        <label>
+          Message (anonymized)
+          <textarea placeholder="Your feedback here..." required></textarea>
+        </label>
+        <button type="submit">Submit</button>
+      </form>
+      <p id="form-status"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>AI Disclosure: This site uses AI-assisted tools for content generation and feedback routing. No personal data is stored.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

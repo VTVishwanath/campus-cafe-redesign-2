@@ -1,0 +1,146 @@
+:root {
+  --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --bg-color: #fff;
+  --text-color: #222;
+  --header-bg: #f8f9fa;
+  --card-bg: #fff;
+  --card-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  --button-bg: #4a6fa5;
+  --button-hover: #3a5a80;
+  --filter-bg: #e9ecef;
+  --form-border: #ddd;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode {
+  --bg-color: #1a1a1a;
+  --text-color: #e0e0e0;
+  --header-bg: #2d2d2d;
+  --card-bg: #2d2d2d;
+  --card-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  --button-bg: #5a7d9a;
+  --button-hover: #4a6fa5;
+  --filter-bg: #3a3f44;
+  --form-border: #444;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--header-bg);
+  padding: 1rem 0;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+#theme-toggle {
+  background-color: var(--button-bg);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#theme-toggle:hover {
+  background-color: var(--button-hover);
+}
+
+.filter-section {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.filter-section button {
+  background-color: var(--filter-bg);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.filter-section button.active {
+  background-color: var(--button-bg);
+  color: white;
+}
+
+#menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background-color: var(--card-bg);
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: var(--card-shadow);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+#feedback-form {
+  max-width: 500px;
+  margin: 0 auto 2rem;
+  display: grid;
+  gap: 1rem;
+}
+
+#feedback-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+#feedback-form input,
+#feedback-form textarea {
+  padding: 0.75rem;
+  border: 1px solid var(--form-border);
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+#feedback-form button {
+  background-color: var(--button-bg);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#feedback-form button:hover {
+  background-color: var(--button-hover);
+}
+
+footer {
+  text-align: center;
+  color: #666;
+  margin-top: 3rem;
+  padding: 2rem 0;
+  border-top: 1px solid #eee;
+}
+
+body.dark-mode footer {
+  color: #aaa;
+  border-top-color: #444;
+}
